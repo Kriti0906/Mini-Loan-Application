@@ -1,4 +1,4 @@
-# Mini Loan Origination Application
+# Mini Loan Application
 
 A modular, console-driven loan origination system implementing an end-to-end lending lifecycle with automated eligibility checks, transactional integrity, six SQL reports, and idempotent background utilities.
 
