@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# Allow MySQL driver in lib folder
+!lib/*.jar
+
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# Build output
+out/
+build/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database credentials (never commit these)
+db.properties
+*.env
