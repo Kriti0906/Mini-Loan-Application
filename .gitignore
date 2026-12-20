@@ -4,7 +4,6 @@
 # Allow MySQL driver in lib folder
 !lib/*.jar
 
-
 # IDE files
 .idea/
 *.iml
@@ -23,3 +22,6 @@ Thumbs.db
 # Database credentials (never commit these)
 db.properties
 *.env
+
+# Generated runtime CSV exports
+pending_reviews_*.csv
