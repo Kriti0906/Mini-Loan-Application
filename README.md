@@ -27,8 +27,7 @@ MiniLoanApplication/
 │   ├── ER_Diagram.md
 │   ├── Design_Document.md
 │   ├── Test_Case_Document.md
-│   ├── Test_Scenarios_Verification_Guide.md
-│   └── Mini_Loan_Origination_Presentation.pptx
+│   └── Mini_Loan_Application_Presentation.pptx
 └── run.bat
 ```
 
