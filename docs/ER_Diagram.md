@@ -107,7 +107,7 @@ erDiagram
 
 ---
 
-### 2. Relationships Explained
+### 2. Relationships 
 
 - **Customer to Loan Application (One-to-Many):** One customer can submit multiple loan applications over time (for example, re-applying after a rejection or applying for both `PERSONAL` and `EDUCATION` loans). Each application belongs to exactly one customer via `customer_id`.
 - **Loan Application to Disbursement (One-to-Zero-or-One):** A loan application has no disbursement while in draft/review/rejected, and at most one disbursement once approved. The `UNIQUE` constraint on `disbursement.application_id` guarantees a loan can never be disbursed twice.
