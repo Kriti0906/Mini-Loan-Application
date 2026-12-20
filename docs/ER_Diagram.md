@@ -1,7 +1,7 @@
 # Mini Loan Origination Application
 ## Entity-Relationship (ER) Diagram
 
-**Database:** `loan_db` (MySQL 8.0+)  
+**Database:** `loan_db` (MySQL)  
 **Schema File:** `sql/schema.sql`  
 **Total Tables:** 7
 
