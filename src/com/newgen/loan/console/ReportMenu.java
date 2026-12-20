@@ -5,7 +5,7 @@ import com.newgen.loan.reports.ReportService;
 import java.time.LocalDate;
 
 
-// Exposes the six SQL reports through an interactive menu.
+// Exposes the SQL reports through an interactive menu.
 
 public class ReportMenu {
 
