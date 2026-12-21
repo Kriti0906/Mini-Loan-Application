@@ -7,7 +7,7 @@ A modular, console-driven loan origination system implementing an end-to-end len
 ## Project Structure
 
 ```text
-MiniLoanApplication/
+Mini-Loan-Application/
 ├── src/
 │   ├── db.properties.example
 │   └── com/newgen/loan/
