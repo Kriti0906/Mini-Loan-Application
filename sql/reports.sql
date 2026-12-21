@@ -1,4 +1,4 @@
---Application Register
+-- Application Register
 -- Shows application details with customer name.
 -- Product and status filters are optional.
 SELECT 
